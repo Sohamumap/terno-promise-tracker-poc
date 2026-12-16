@@ -1,0 +1,8 @@
+[
+ {"to": "ana@client.example", "thread": "t1", "date": "2026-12-07", "body": "Thanks for the call. I'll send the revised proposal by Wednesday."},
+ {"to": "ana@client.example", "thread": "t1", "date": "2026-12-09", "body": "Hi Ana, here's the revised proposal as promised.", "attachments": ["proposal_v2.pdf"]},
+ {"to": "raj@partner.example", "thread": "t2", "date": "2026-12-10", "body": "Good question, I'll get back to you tomorrow on pricing."},
+ {"to": "team@ourco.example", "thread": "t3", "date": "2026-12-14", "body": "I will review the onboarding doc by end of week."},
+ {"to": "lee@vendor.example", "thread": "t4", "date": "2026-12-16", "body": "Let me look into the invoice today."},
+ {"to": "mo@friend.example", "thread": "t5", "date": "2026-12-15", "body": "I'll book the table for next friday."}
+]
